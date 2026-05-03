@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+body {
+  background-color: #020617;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.glass {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+}
+
+.neon-glow {
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
+}
+
+.shark-gradient {
+  background: radial-gradient(circle at top right, #1e3a8a, #020617);
+}
+
+.scroll-hide::-webkit-scrollbar {
+  display: none;
+}

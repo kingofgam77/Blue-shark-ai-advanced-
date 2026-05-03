@@ -1,0 +1,8 @@
+{
+  "name": "Blue Shark AI",
+  "description": "A multi-persona AI assistant with specific modes for homework, ethical hacking, coding, and pro chat, featuring voice input and output.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
